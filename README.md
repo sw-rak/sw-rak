@@ -1,4 +1,5 @@
 ## Hi there 👋
+I'm Wonrak Son. I'm learning to be a professional.
 
 <!--
 **sw-rak/sw-rak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
